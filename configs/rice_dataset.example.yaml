@@ -1,0 +1,13 @@
+# Example YOLOv8 dataset config
+# Replace these paths with your dataset locations.
+# Expected label format: YOLO (class x_center y_center width height) normalized.
+
+path: /absolute/path/to/rice_dataset
+train: images/train
+val: images/val
+# test: images/test
+
+# Update class names to match your dataset
+names:
+  0: pest
+  1: disease
